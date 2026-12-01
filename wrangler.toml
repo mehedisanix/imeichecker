@@ -1,0 +1,7 @@
+name = "neir-imei-api"
+main = "worker.js"
+compatibility_date = "2026-11-30"
+
+[vars]
+ADMIN_PASSWORD = "5274100"
+IMEI_API_KEY = "f43f0d0c-27b0-408a-abd0-585fabea6adf"
